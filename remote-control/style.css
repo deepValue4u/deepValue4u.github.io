@@ -104,7 +104,10 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .doc main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
 
 .doc header { margin-bottom: 24px; }
-.doc header a {
+/* On the FAQ the brand is a link home. On Privacy and Terms it is plain text
+   (.doc-brand): the app opens those two pages on their own, and the reader
+   should not be able to wander off to other pages from there. */
+.doc header a, .doc-brand {
   display: inline-flex; align-items: center; gap: 10px;
   color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500;
 }
